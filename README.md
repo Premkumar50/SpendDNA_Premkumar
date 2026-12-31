@@ -119,18 +119,6 @@ Created a text-based heatmap using ASCII characters to compare transaction activ
 ### 10. Final Financial Report
 Generated a console-based report containing financial summaries, top spending categories, vendor information, monthly food delivery spending, anomalies, and detected archetypes.
 
-
-
-## How to Run the Project
-
-1. Open Google Colab.
-2. Upload `SpendDNA_Prem_Kumar.ipynb`.
-3. Upload `rahul_transactions.csv` to the Colab environment.
-4. Make sure the CSV file is available at `/content/rahul_transactions.csv`.
-5. Open the notebook.
-6. Run the cells sequentially.
-7. Review the outputs and generated financial insights.
-
 ---
 
 ## Learning Outcomes
